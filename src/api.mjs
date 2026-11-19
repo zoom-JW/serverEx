@@ -3,13 +3,7 @@ import { createPOST, createSpecificHandler } from "./helper.mjs"
 
 const controles = {
     addUsers: (req, res) => {
-        try {
 
-        } catch (err) {
-            console.log(err)
-            res.status(500).send("internal server error")
-            return
-        }
         res.append("content-type", "application/json")
         res.status(201)
         const { id, name } = req.body
