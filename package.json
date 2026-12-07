@@ -1,7 +1,7 @@
 {
   "name": "express-hw01-tests",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "server.mjs",
   "license": "MIT",
   "devDependencies": {
     "@testing-library/jest-dom": "^6.6.3",
@@ -13,11 +13,12 @@
   },
   "dependencies": {
     "express": "^5.1.0",
+    "express-session": "^1.19.0",
     "typescript": "^5.8.3"
   },
   "scripts": {
-    "start": "node src/server.mjs",
-    "dev": "nodemon src/server.mjs",
+    "start": "node server.mjs",
+    "dev": "nodemon server.mjs",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage"
